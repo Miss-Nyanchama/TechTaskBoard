@@ -156,5 +156,9 @@ Partial Class frmLogin
     Friend WithEvents lblMessage As Label
     Friend WithEvents txtUsername As TextBox
     Friend WithEvents lblPassword As Label
+    Friend WithEvents lblUser As Label
+    Friend WithEvents btnTasks As Button
+    Friend WithEvents btnLogout As Button
+    Friend WithEvents dgvTasks As DataGridView
 
 End Class
